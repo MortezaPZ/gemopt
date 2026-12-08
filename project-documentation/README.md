@@ -35,6 +35,7 @@
 | [`13-change-history.md`](13-change-history.md) | تاریخچه مخزن و شاخه واگرا |
 | [`diagrams/`](diagrams/) | منبع نمودارهای Mermaid |
 | [`evidence/`](evidence/) | manifest، پوشش، ماتریس شواهد، audit و گزارش اقدامات |
+| [`gemopt-documentation.pdf`](gemopt-documentation.pdf) | نسخه چاپی همین فصل‌ها، فارسی و راست‌به‌چپ |
 
 ## نسخه بررسی‌شده
 
